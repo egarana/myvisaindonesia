@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+@layer base {
+    html {
+        @apply text-gray-600
+    }
+
+    h1 {
+        @apply text-gray-800
+    }
+}
+
+/*  Home - Testimonial */
+
+
+#testimonial-pagination .carousel__pagination-item button {
+    @apply !p-0
+}
+
+#testimonial-pagination .carousel__pagination-item button:after {
+    @apply !w-3 !h-3 !rounded-full
+}
+
+#testimonial-pagination .carousel__pagination-item button.carousel__pagination-button:after {
+    @apply !bg-gray-400/30
+}
+
+#testimonial-pagination .carousel__pagination-item button.carousel__pagination-button--active:after {
+    @apply !bg-gray-400
+}
